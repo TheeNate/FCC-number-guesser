@@ -30,6 +30,7 @@ fi
 SECRET_NUMBER=$(( RANDOM % 1000 + 1 ))
 GUESS_COUNT=0
 
+# Start the guessing game
 echo "Guess the secret number between 1 and 1000:"
 
 while true
